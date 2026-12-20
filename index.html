@@ -5,19 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline';" />
   <meta name="referrer" content="no-referrer" />
-  <title>kysty — Drip Client Crack No Root</title>
+  <title>KYSTY XITERZ — Drip Client Crack No Root</title>
   <style>
     :root {
       --bg: #050811;
-      --card: #0c101d;
-      --card-border: #182236;
-      --primary-glow: #00f0ff;
-      --accent: #00d2ff;
+      --surface: #0b1120;
+      --card: #0e1526;
+      --border: #1e293b;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --cyan: #00f0ff;
+      --accent: #38bdf8;
       --success: #10b981;
       --success-hover: #059669;
       --text: #f8fafc;
-      --muted: #64748b;
-      --input-bg: #0e1424;
+      --muted: #94a3b8;
     }
 
     * {
@@ -28,7 +30,7 @@
     }
 
     body {
-      background: radial-gradient(circle at top, #0f172a 0%, var(--bg) 70%);
+      background: radial-gradient(circle at top, #0f172a 0%, var(--bg) 75%);
       color: var(--text);
       min-height: 100vh;
       display: flex;
@@ -36,216 +38,259 @@
       align-items: center;
     }
 
+    /* Header Ala Katalog */
     header {
       width: 100%;
-      max-width: 460px;
-      padding: 16px 20px;
+      max-width: 960px;
+      padding: 14px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid var(--card-border);
-      background: rgba(5, 8, 17, 0.9);
+      background: rgba(5, 8, 17, 0.92);
+      border-bottom: 1px solid var(--border);
       backdrop-filter: blur(10px);
       position: sticky;
       top: 0;
-      z-index: 10;
+      z-index: 20;
     }
 
     .brand {
-      font-size: 1.4rem;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      color: var(--primary-glow);
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: 1px;
       text-transform: uppercase;
-      text-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
     }
 
-    .badge-safe {
+    .brand span {
+      color: var(--accent);
+    }
+
+    .badge-online {
       font-size: 0.7rem;
       color: #34d399;
       background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(52, 211, 153, 0.25);
+      border: 1px solid rgba(52, 211, 153, 0.3);
       padding: 4px 10px;
       border-radius: 999px;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: 0.5px;
     }
 
     main {
       width: 100%;
-      max-width: 460px;
-      padding: 20px 14px 40px;
+      max-width: 960px;
+      padding: 18px 16px 40px;
     }
 
-    .main-box {
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 22px 18px;
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    /* Box Cari Produk */
+    .search-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 20px;
     }
 
-    .product-header {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 24px;
-    }
-
-    .product-thumb {
-      width: 64px;
-      height: 64px;
-      border-radius: 12px;
-      object-fit: cover;
-      border: 2px solid #ec4899;
-      box-shadow: 0 0 12px rgba(236, 72, 153, 0.3);
-    }
-
-    .product-title {
-      font-size: 1.25rem;
+    .search-label {
+      font-size: 0.9rem;
       font-weight: 800;
-      letter-spacing: 0.5px;
-      color: var(--primary-glow);
+      letter-spacing: 0.8px;
+      margin-bottom: 12px;
+      color: var(--text);
       text-transform: uppercase;
-      line-height: 1.3;
     }
 
-    .section-label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
+    .search-label span {
+      color: var(--accent);
+      margin-right: 6px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
       margin-bottom: 12px;
     }
 
-    /* List Pilihan Durasi (Persis seperti gambar) */
-    .duration-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 22px;
-    }
-
-    .duration-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: #090e1a;
-      border: 1px solid #141c2e;
-      border-radius: 12px;
-      padding: 16px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      user-select: none;
-    }
-
-    .duration-item:hover {
-      border-color: #1e2d4a;
-    }
-
-    .duration-item.active {
-      border-color: var(--primary-glow);
-      background: rgba(0, 240, 255, 0.04);
-      box-shadow: 0 0 12px rgba(0, 240, 255, 0.15);
-    }
-
-    .item-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .radio-circle {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      border: 2px solid var(--muted);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.2s ease;
-    }
-
-    .duration-item.active .radio-circle {
-      border-color: var(--primary-glow);
-    }
-
-    .radio-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: transparent;
-      transition: background 0.2s ease;
-    }
-
-    .duration-item.active .radio-dot {
-      background: var(--primary-glow);
-      box-shadow: 0 0 6px var(--primary-glow);
-    }
-
-    .duration-text {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .price-text {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--accent);
-    }
-
-    /* Input User Credentials & Voucher */
-    .form-group {
-      margin-bottom: 14px;
-    }
-
-    .form-input {
-      width: 100%;
-      background: var(--input-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 10px;
-      padding: 14px;
+    .search-input {
+      flex: 1;
+      background: #060a14;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
       color: var(--text);
       font-size: 0.88rem;
       outline: none;
-      transition: border-color 0.2s ease;
     }
 
-    .form-input::placeholder {
-      color: #3b4963;
-      text-transform: uppercase;
-      font-size: 0.75rem;
-      letter-spacing: 0.5px;
-    }
-
-    .form-input:focus {
+    .search-input:focus {
       border-color: var(--accent);
     }
 
-    /* Tombol Order Sekarang */
-    .btn-order {
+    .search-btn {
+      background: #141e33;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      padding: 0 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cat-btn {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .cat-btn.active {
+      background: rgba(37, 99, 235, 0.25);
+      border-color: var(--primary);
+      color: #60a5fa;
+    }
+
+    /* Grid Katalog Produk */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .product-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+      position: relative;
+    }
+
+    .platform-badge {
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: rgba(15, 23, 42, 0.92);
+      border-bottom-left-radius: 8px;
+      color: #e2e8f0;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 4px 8px;
+      letter-spacing: 0.5px;
+      z-index: 2;
+      border-left: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-img-wrap {
       width: 100%;
-      background: linear-gradient(90deg, #7c3aed 0%, #00d2ff 100%);
+      aspect-ratio: 1 / 1;
+      background: #060a14;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .card-stats {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .stat-box strong {
+      display: block;
+      color: var(--text);
+      font-size: 0.8rem;
+      margin-top: 2px;
+    }
+
+    .stat-stok strong {
+      color: #34d399;
+    }
+
+    .btn-buy-now {
+      width: 100%;
+      background: var(--primary);
       color: #fff;
       border: none;
-      border-radius: 10px;
-      padding: 15px;
-      font-size: 0.95rem;
-      font-weight: 700;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
       text-transform: uppercase;
-      letter-spacing: 1px;
       cursor: pointer;
-      margin-top: 10px;
-      transition: opacity 0.2s ease;
+      transition: background 0.2s;
     }
 
-    .btn-order:hover {
-      opacity: 0.9;
+    .btn-buy-now:hover {
+      background: var(--primary-hover);
     }
 
-    /* Modal QRIS */
+    .btn-download {
+      width: 100%;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-download:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      color: var(--muted);
+      padding: 32px 16px;
+      font-size: 0.9rem;
+      grid-column: 1 / -1;
+    }
+
+    /* Modal Umum */
     .modal-overlay {
       position: fixed;
       inset: 0;
@@ -263,15 +308,16 @@
     }
 
     .modal-box {
-      background: var(--card);
-      border: 1px solid var(--card-border);
+      background: #0c101d;
+      border: 1px solid #182236;
       border-radius: 16px;
       width: 100%;
-      max-width: 360px;
+      max-width: 400px;
       padding: 20px;
-      text-align: center;
       position: relative;
       box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7);
+      max-height: 92vh;
+      overflow-y: auto;
     }
 
     .modal-close {
@@ -283,13 +329,131 @@
       color: var(--muted);
       font-size: 1.5rem;
       cursor: pointer;
+      line-height: 1;
     }
 
     .modal-title {
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       font-weight: 800;
-      margin-bottom: 4px;
-      color: var(--primary-glow);
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      padding-right: 24px;
+    }
+
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 10px;
+    }
+
+    .duration-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .duration-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #090e1a;
+      border: 1px solid #141c2e;
+      border-radius: 10px;
+      padding: 13px 14px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .duration-item.active {
+      border-color: var(--cyan);
+      background: rgba(0, 240, 255, 0.05);
+      box-shadow: 0 0 10px rgba(0, 240, 255, 0.12);
+    }
+
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .radio-circle {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .duration-item.active .radio-circle {
+      border-color: var(--cyan);
+    }
+
+    .radio-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: transparent;
+    }
+
+    .duration-item.active .radio-dot {
+      background: var(--cyan);
+    }
+
+    .duration-text {
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .price-text {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .form-group {
+      margin-bottom: 10px;
+    }
+
+    .form-input {
+      width: 100%;
+      background: #0e1424;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      color: var(--text);
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .form-input:focus {
+      border-color: var(--accent);
+    }
+
+    .btn-order {
+      width: 100%;
+      background: linear-gradient(90deg, #7c3aed 0%, #00d2ff 100%);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 13px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    /* QR Modal */
+    .qr-box-center {
+      text-align: center;
     }
 
     .order-summary {
@@ -299,11 +463,10 @@
       margin-bottom: 14px;
     }
 
-    /* Bagian QR saja diperbesar */
     .qr-crop-box {
       width: 240px;
       height: 240px;
-      margin: 0 auto 14px;
+      margin: 0 auto 12px;
       background: #ffffff;
       border-radius: 12px;
       overflow: hidden;
@@ -322,10 +485,24 @@
       user-select: none;
     }
 
+    .qr-crop-box img.is-fallback {
+      width: 100%;
+      height: 100%;
+      top: 50%;
+      object-fit: contain;
+    }
+
+    .qr-status {
+      font-size: 0.75rem;
+      color: #f59e0b;
+      margin-bottom: 10px;
+      display: none;
+    }
+
     .qr-note {
       font-size: 0.78rem;
       color: var(--muted);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       line-height: 1.4;
     }
 
@@ -339,7 +516,6 @@
       padding: 13px;
       font-size: 0.9rem;
       font-weight: 700;
-      transition: background 0.2s;
     }
 
     .btn-wa:hover {
@@ -350,26 +526,62 @@
       text-align: center;
       color: var(--muted);
       font-size: 0.72rem;
-      padding: 16px;
+      padding: 18px;
+      margin-top: auto;
     }
   </style>
 </head>
 <body>
 
   <header>
-    <div class="brand">kysty</div>
-    <div class="badge-safe">ONLINE</div>
+    <div class="brand">KYSTY <span>XITERZ</span></div>
+    <div class="badge-online">ONLINE</div>
   </header>
 
   <main>
-    <div class="main-box">
-      <div class="product-header">
-        <img src="produk.jpg" class="product-thumb" alt="Drip Client" />
-        <h1 class="product-title">DRIP CLIENT CRACK NO ROOT</h1>
+    <!-- Pencarian & Kategori -->
+    <section class="search-box">
+      <div class="search-label"><span>&gt;_</span>CARI PRODUK</div>
+      <div class="search-row">
+        <input type="text" id="searchInput" class="search-input" placeholder="Ketik nama script..." />
+        <button type="button" class="search-btn" id="searchBtn">Cari</button>
       </div>
+      <div class="category-tabs">
+        <button type="button" class="cat-btn active" data-cat="ALL">ALL</button>
+        <button type="button" class="cat-btn" data-cat="FREE FIRE">FREE FIRE</button>
+        <button type="button" class="cat-btn" data-cat="MLBB">MLBB</button>
+        <button type="button" class="cat-btn" data-cat="PUBG">PUBG</button>
+      </div>
+    </section>
+
+    <!-- Grid Katalog (1 Produk) -->
+    <section class="catalog-grid" id="catalogGrid">
+      <article class="product-card" data-name="DRIP CLIENT CRACK NO ROOT" data-cat="FREE FIRE">
+        <div class="platform-badge">ANDROID/IOS</div>
+        <div class="card-img-wrap">
+          <img id="productImg" src="produk.jpg" alt="Drip Client Crack No Root" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">DRIP CLIENT CRACK NO ROOT</h2>
+          <div class="card-stats">
+            <div class="stat-box">Terjual<strong>624</strong></div>
+            <div class="stat-box stat-stok">Stok<strong>Tersedia</strong></div>
+          </div>
+          <button type="button" class="btn-buy-now" id="btnOpenOrder">BUY NOW</button>
+          <a href="#" class="btn-download" id="btnDownloadInfo">Download</a>
+        </div>
+      </article>
+      <div class="empty-msg" id="emptyMsg">Produk tidak ditemukan.</div>
+    </section>
+  </main>
+
+  <!-- Modal 1: Pilih Durasi & User Credentials -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="btnCloseOrder">&times;</button>
+      <h2 class="modal-title">DRIP CLIENT CRACK NO ROOT</h2>
 
       <div class="section-label">1. SELECT DURATION / TARGET</div>
-
       <div class="duration-list">
         <div class="duration-item active" data-duration="1 DAY" data-price="10K">
           <div class="item-left">
@@ -406,7 +618,7 @@
 
       <div class="section-label">USER CREDENTIALS</div>
       <div class="form-group">
-        <input type="text" id="userInput" class="form-input" placeholder="PINZ" />
+        <input type="text" id="userInput" class="form-input" placeholder="kysty" />
       </div>
       <div class="form-group">
         <input type="text" id="voucherInput" class="form-input" placeholder="VOUCHER CODE (OPTIONAL)" />
@@ -414,18 +626,19 @@
 
       <button type="button" class="btn-order" id="btnOrder">ORDER SEKARANG</button>
     </div>
-  </main>
+  </div>
 
-  <!-- Modal QRIS -->
+  <!-- Modal 2: Scan QRIS -->
   <div class="modal-overlay" id="paymentModal">
-    <div class="modal-box">
-      <button type="button" class="modal-close" id="btnClose">&times;</button>
-      <h2 class="modal-title">Scan QRIS</h2>
+    <div class="modal-box qr-box-center">
+      <button type="button" class="modal-close" id="btnCloseQR">&times;</button>
+      <h2 class="modal-title" style="padding-right:0;">Scan QRIS</h2>
       <div class="order-summary" id="orderSummary">DRIP CLIENT CRACK NO ROOT • 1 DAY (Rp 10K)</div>
 
       <div class="qr-crop-box">
-        <img src="qris.jpg" alt="Kode QR Pembayaran" />
+        <img id="qrImg" src="qris.jpg" alt="Kode QR Pembayaran" />
       </div>
+      <div class="qr-status" id="qrStatus">File qris.jpg belum ditemukan di root repo Kiwsty.</div>
 
       <p class="qr-note">
         Scan QR menggunakan DANA, OVO, GoPay, ShopeePay, atau m-Banking.<br />
@@ -449,55 +662,87 @@
 
       let selectedDuration = "1 DAY";
       let selectedPrice = "10K";
+      let activeCategory = "ALL";
 
-      const items = document.querySelectorAll(".duration-item");
+      const searchInput = document.getElementById("searchInput");
+      const searchBtn = document.getElementById("searchBtn");
+      const catButtons = document.querySelectorAll(".cat-btn");
+      const cards = document.querySelectorAll(".product-card");
+      const emptyMsg = document.getElementById("emptyMsg");
+
+      const btnOpenOrder = document.getElementById("btnOpenOrder");
+      const btnDownloadInfo = document.getElementById("btnDownloadInfo");
+      const orderModal = document.getElementById("orderModal");
+      const btnCloseOrder = document.getElementById("btnCloseOrder");
+      const durationItems = document.querySelectorAll(".duration-item");
+      const userInput = document.getElementById("userInput");
+      const voucherInput = document.getElementById("voucherInput");
       const btnOrder = document.getElementById("btnOrder");
-      const btnClose = document.getElementById("btnClose");
-      const modal = document.getElementById("paymentModal");
+
+      const paymentModal = document.getElementById("paymentModal");
+      const btnCloseQR = document.getElementById("btnCloseQR");
       const orderSummary = document.getElementById("orderSummary");
       const btnConfirmWA = document.getElementById("btnConfirmWA");
-      const userInput = document.getElementById("userInput");
 
-      function updateWALink() {
-        const userCred = userInput.value.trim() || "PINZ";
-        const message =
-          "hai saya sudah TF mohon di proses yab\n" +
-          "Produk: " + PRODUCT_NAME + "\n" +
-          "Paket: " + selectedDuration + " (Rp " + selectedPrice + ")\n" +
-          "User: " + userCred;
-        btnConfirmWA.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message);
-        orderSummary.textContent = PRODUCT_NAME + " • " + selectedDuration + " (Rp " + selectedPrice + ")";
+      const productImg = document.getElementById("productImg");
+      const qrImg = document.getElementById("qrImg");
+      const qrStatus = document.getElementById("qrStatus");
+
+      function attachImageFallback(imgEl, candidates, onAllFailed) {
+        let idx = 0;
+        imgEl.addEventListener("error", function () {
+          idx += 1;
+          if (idx < candidates.length) {
+            imgEl.src = candidates[idx];
+          } else if (typeof onAllFailed === "function") {
+            onAllFailed();
+          }
+        });
       }
 
-      items.forEach(function (item) {
-        item.addEventListener("click", function () {
-          items.forEach(function (i) { i.classList.remove("active"); });
-          item.classList.add("active");
-          selectedDuration = item.dataset.duration;
-          selectedPrice = item.dataset.price;
-          updateWALink();
-        });
-      });
+      const emptySvg =
+        "data:image/svg+xml;utf8," +
+        encodeURIComponent(
+          '<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">' +
+            '<rect width="240" height="240" fill="#f1f5f9"/>' +
+            '<text x="120" y="114" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">QRIS BELUM TERUPLOAD</text>' +
+            '<text x="120" y="136" font-family="sans-serif" font-size="11" fill="#475569" text-anchor="middle">Upload qris.jpg ke root repo</text>' +
+          "</svg>"
+        );
 
-      userInput.addEventListener("input", updateWALink);
-
-      btnOrder.addEventListener("click", function () {
-        updateWALink();
-        modal.classList.add("show");
-      });
-
-      btnClose.addEventListener("click", function () {
-        modal.classList.remove("show");
-      });
-
-      modal.addEventListener("click", function (e) {
-        if (e.target === modal) {
-          modal.classList.remove("show");
+      attachImageFallback(productImg, ["produk.jpg", "produk.jpeg", "produk.png", "Produk.jpg"]);
+      attachImageFallback(
+        qrImg,
+        ["qris.jpg", "qris.jpeg", "qris.png", "QRIS.jpg"],
+        function () {
+          qrImg.classList.add("is-fallback");
+          qrImg.src = emptySvg;
+          qrStatus.style.display = "block";
         }
-      });
+      );
 
-      updateWALink();
-    })();
-  </script>
-</body>
-</html>
+      function filterCatalog() {
+        const keyword = searchInput.value.trim().toUpperCase();
+        let visibleCount = 0;
+        cards.forEach(function (card) {
+          const name = (card.dataset.name || "").toUpperCase();
+          const cat = (card.dataset.cat || "").toUpperCase();
+          const matchCat = activeCategory === "ALL" || cat === activeCategory;
+          const matchText = !keyword || name.indexOf(keyword) !== -1;
+          if (matchCat && matchText) {
+            card.style.display = "flex";
+            visibleCount += 1;
+          } else {
+            card.style.display = "none";
+          }
+        });
+        emptyMsg.style.display = visibleCount === 0 ? "block" : "none";
+      }
+
+      searchInput.addEventListener("input", filterCatalog);
+      searchBtn.addEventListener("click", filterCatalog);
+
+      catButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          catButtons.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList
